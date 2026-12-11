@@ -6,6 +6,18 @@ It provides a common operating frame for moving from an advocacy objective to a 
 
 The manual is intended to support practitioners and organisations without assuming that advocacy is a single campaign technique. It treats advocacy as an operating capability whose decisions, evidence, methods, outputs, and learning can be made explicit.
 
+## Public-benefit mission
+
+**Making institutional knowledge accessible to the people whose lives are governed by it.**
+
+The manual seeks to reduce the gap between formal rights and the practical ability to exercise them. Its public knowledge products should help people understand decisions, protect essential supports, preserve evidence, communicate their needs, identify review and escalation pathways, and recognise and respond to systemic barriers. Research into injustice should contribute to reducing injustice.
+
+The immediate priority is disability justice and practical NDIS self-advocacy in Australia, including support continuity, funding changes, reassessment and review pathways, independent advocacy access, institutional accountability and the unequal distribution of administrative and economic burdens. This priority does not limit the manual's broader advocacy mission.
+
+Public resources should be free to access, independently usable, written in clear language, and offered in accessible formats, including Easy Read and AAC where appropriate. People should not need to understand the private research infrastructure or machine-readable architecture to benefit. Time-sensitive guidance must be checked against current authoritative sources, identify applicable jurisdiction and dates, and distinguish general information from individual legal advice. Preserve privacy, consent, authorship and licensing; distinguish evidence from interpretation and avoid unsupported allegations or guarantees.
+
+The manual is the curated public-facing knowledge product of Strategic Self-Advocacy research. Private source infrastructure and restricted evidence are not publication outputs. Existing public products should be reused and improved before creating duplicates.
+
 ## Human purpose
 
 The human purpose of this manual is to strengthen the ability of people, communities, advocates, and organisations to pursue fair and accountable change when individual action alone is insufficient to influence the systems that affect people's lives.
