@@ -3,7 +3,7 @@ repository:
   name: strategic-advocacy-operating-manual
   owner: Sarah-Ailish-McLoughlin
   visibility: public
-  purpose: "Governed public reference implementation for strategic advocacy practice."
+  purpose: "Making institutional knowledge accessible to the people whose lives are governed by it through free, accessible, practical strategic advocacy knowledge products."
   status: foundation
   version: "0.1-dev"
 governance:
