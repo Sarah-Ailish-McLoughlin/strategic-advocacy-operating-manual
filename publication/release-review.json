@@ -1,0 +1,27 @@
+{
+  "work": "Strategic Advocacy Operating Manual",
+  "repository": "https://github.com/Sarah-Ailish-McLoughlin/strategic-advocacy-operating-manual",
+  "source_commit": "525670a264ebf3b558d1c6bdb60723b95ea39fdf",
+  "state": "draft_review",
+  "release_approved": false,
+  "source_references": [
+    {
+      "label": "Purpose and public benefit",
+      "path": "00-start-here/purpose.md"
+    },
+    {
+      "label": "Strategy development playbook",
+      "path": "playbooks/strategy-development.md"
+    },
+    {
+      "label": "Manual manifest",
+      "path": "manifests/manual.yaml"
+    },
+    {
+      "label": "Human approval and governance",
+      "path": "GOVERNANCE.md"
+    }
+  ],
+  "rights_scope": "The repository manifest identifies the repository owner. Confirm named intellectual authorship, contributor credits and a scoped licence before an archival deposit.",
+  "release_conditions": "Resolve author and licence evidence with the source owner before creating release metadata."
+}
