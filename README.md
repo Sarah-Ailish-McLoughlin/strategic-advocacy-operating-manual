@@ -2,6 +2,16 @@
 
 A public, governed reference implementation for designing, conducting, evaluating, and improving strategic advocacy.
 
+## Our purpose
+
+**Making institutional knowledge accessible to the people whose lives are governed by it.**
+
+This manual exists to help people protect their rights, preserve their agency, understand institutional decisions and respond to systemic injustice. Knowledge about rights and accountability should not be restricted to people who can afford professional assistance.
+
+Our immediate public-benefit priority is disability justice, NDIS navigation and practical self-advocacy, particularly for people facing changes to supports or barriers to independent advocacy. We aim to provide free, accessible, standalone guidance, tools and templates that people can use without specialist technical knowledge.
+
+This is a curated public knowledge product informed by Strategic Self-Advocacy research, not a mirror of its private research and production infrastructure. See [Purpose](00-start-here/purpose.md) for the public-benefit commitments and [Scope](00-start-here/scope.md) for boundaries.
+
 ## Status
 
 **Foundation / v0.1 development**
