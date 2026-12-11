@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Parse ontology artefacts and test positive and negative SHACL fixtures."""
 from pathlib import Path
+import csv
+import re
 import json
 import sys
 
@@ -34,7 +36,42 @@ def run_shacl(data_graph: Graph, shapes_graph: Graph, ontology_graph: Graph):
     )
 
 
+def validate_external_mappings():
+    path = ROOT / "ontology" / "external-mappings.csv"
+    seen = set()
+    with path.open(encoding="utf-8", newline="") as handle:
+        for row in csv.DictReader(handle):
+            if None in row or any(not value for value in row.values()):
+                raise ValueError("Malformed or incomplete mapping row")
+            key = tuple(row[k] for k in ("local_term", "external_vocabulary", "external_term"))
+            if key in seen:
+                raise ValueError(f"Duplicate mapping: {key}")
+            seen.add(key)
+            if row["external_vocabulary"] != "Wikidata":
+                continue
+            qid = row["external_term"]
+            if not re.fullmatch(r"Q[1-9][0-9]*", qid):
+                raise ValueError(f"Invalid Wikidata identifier: {qid}")
+            relation = row["mapping_relation"]
+            status = row["status"]
+            if relation not in {"none", "topic", "context", "related", "broader-alignment", "narrower-alignment"}:
+                raise ValueError(f"Unsupported Wikidata relation: {relation}")
+            if status not in {"proposed", "rejected-as-general"}:
+                raise ValueError(f"Unapproved Wikidata mapping status: {status}")
+            if status == "proposed":
+                note = row["review_note"]
+                if f"https://www.wikidata.org/wiki/{qid}" not in note or not re.search(r"inspected \\d{4}-\\d{2}-\\d{2}", note):
+                    raise ValueError(f"Missing Wikidata provenance: {qid}")
+                local = row["local_term"]
+                if "/" in local and not (ROOT / local).is_file():
+                    raise ValueError(f"Unresolved local artefact: {local}")
+            elif relation != "none":
+                raise ValueError("Rejected mapping cannot assert a relation")
+    print(f"checked {len(seen)} external mapping rows; no equivalence inferred")
+
+
 def main() -> int:
+    validate_external_mappings()
     ontology_graph = parse_rdf(ONTOLOGY)
     shapes_graph = parse_rdf(SHAPES)
 
