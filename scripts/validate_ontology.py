@@ -60,7 +60,7 @@ def validate_external_mappings():
                 raise ValueError(f"Unapproved Wikidata mapping status: {status}")
             if status == "proposed":
                 note = row["review_note"]
-                if f"https://www.wikidata.org/wiki/{qid}" not in note or not re.search(r"inspected \\d{4}-\\d{2}-\\d{2}", note):
+                if f"https://www.wikidata.org/wiki/{qid}" not in note or not re.search(r"inspected \d{4}-\d{2}-\d{2}", note):
                     raise ValueError(f"Missing Wikidata provenance: {qid}")
                 local = row["local_term"]
                 if "/" in local and not (ROOT / local).is_file():
