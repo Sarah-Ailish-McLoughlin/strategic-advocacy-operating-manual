@@ -18,7 +18,7 @@ Unused funds can carry into a later period of the same plan, but not into a new 
 
 ## Check invoices and payments
 
-Match each invoice to the support actually received, agreed price, quantity, service date and applicable category. Check for duplicates and unfamiliar providers. Self-managed participants should retain invoices, receipts and supporting payment or payroll records for five years. Use the existing evidence log privately. Plan-managed participants can request their monthly financial statement and ask about discrepancies or delayed claims.
+Match each invoice to the support actually received, agreed price, quantity, service date and applicable category. Check for duplicates and unfamiliar providers. Keep invoices, receipts and payment or payroll records. The NDIA September 2026 advisory group confirms a three-year NDIS legal retention requirement for self-managers. Separate tax, employment or other duties may require longer retention. Do not destroy existing records solely on this basis. Use the existing evidence log privately. Plan-managed participants can request their monthly financial statement and ask about discrepancies or delayed claims.
 
 If a claim appears incorrect, contact the provider or plan manager and the NDIA on 1800 800 110. Request written clarification and correction. If you suspect fraud, use the official NDIA reporting pathway. Do not publish identifying records.
 
@@ -47,3 +47,6 @@ Debt-specific statutory review rights and hardship procedures require separate v
 [Plain-language companion](ndis-financial-administration-plain-language.md)
 
 Participant, legal currency, accessibility and rights review required before release.
+
+## Record retention and late claims clarification
+The reform overview specifies three years for participants, five for nominees and seven for providers; check commencement and transitional requirements for each role before disposal. Sources: https://www.ndis.gov.au/ndis-laws/securing-ndis-future-generations ; https://www.ndis.gov.au/news/11722-self-management-advisory-group-meeting-summary-september-2026 (17 September 2026). For exceptional late claims, ask about the individual Claim and Payment Enquiry process: https://www.ndis.gov.au/news/11764-new-90-day-claiming-timeframe-starts-1-december-2026 (effective 1 December 2026). Debt-specific legal rights remain unverified.
