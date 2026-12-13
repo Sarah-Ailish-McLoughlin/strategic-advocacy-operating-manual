@@ -50,3 +50,7 @@ Participant, legal currency, accessibility and rights review required before rel
 
 ## Record retention and late claims clarification
 The reform overview specifies three years for participants, five for nominees and seven for providers; check commencement and transitional requirements for each role before disposal. Sources: https://www.ndis.gov.au/ndis-laws/securing-ndis-future-generations ; https://www.ndis.gov.au/news/11722-self-management-advisory-group-meeting-summary-september-2026 (17 September 2026). For exceptional late claims, ask about the individual Claim and Payment Enquiry process: https://www.ndis.gov.au/news/11764-new-90-day-claiming-timeframe-starts-1-december-2026 (effective 1 December 2026). Debt-specific legal rights remain unverified.
+
+## Fact-check clarification — 14 December 2026
+
+The reform overview specifies participant 3 years, nominee 5 years, provider 7 years. Confirm role-specific commencement and transitional rules before destroying records. https://www.ndis.gov.au/news/11722-self-management-advisory-group-meeting-summary-september-2026 ; https://www.ndis.gov.au/ndis-laws/securing-ndis-future-generations . Late claims: individual Claim and Payment Enquiry, effective 1 December 2026: https://www.ndis.gov.au/news/11764-new-90-day-claiming-timeframe-starts-1-december-2026 .
