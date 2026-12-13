@@ -17,7 +17,7 @@ Call 000 for immediate danger. If NDIS provider-related harm or loss of essentia
 | Queensland discrimination or applicable Queensland public entity human rights issue | [Queensland Human Rights Commission](https://www.qhrc.qld.gov.au/complaints/before-making-a-complaint) |
 | Reviewable NDIA decision | Internal review and Administrative Review Tribunal, not a service complaint |
 
-The Ombudsman examines government administration, not direct provider complaints. It generally asks people to approach the agency first and allow 21 working days for a response; seek advice sooner if urgency warrants. It can recommend improvements but does not replace merits review. The NDIS Commission is a regulator, not a tribunal for individual funding disputes. Keep review deadlines separate from complaints. Seek legal advice promptly about overlapping discrimination jurisdictions and time limits; Queensland complaints generally should be lodged within 12 months, with possible exceptions. Do not assume the same deadline applies federally. International reporting is not an emergency or domestic appeal mechanism.
+The Ombudsman examines government administration, not direct provider complaints. It generally asks people to approach the agency first and allow 21 working days for a response; seek advice sooner if urgency warrants. It can recommend improvements but does not replace merits review. The NDIS Commission is a regulator, not a tribunal for individual funding disputes. Keep review deadlines separate from complaints. Seek legal advice promptly about overlapping discrimination jurisdictions and time limits; Check the applicable Queensland complaint deadline with QHRC. Do not assume the same deadline applies federally. International reporting is not an emergency or domestic appeal mechanism.
 
 ## Reduce repeated administrative labour
 
@@ -48,3 +48,7 @@ Use existing [evidence record](../templates/evidence-record.yaml) privately wher
 Official linked complaint guidance above was checked on 14 December 2026. Additional sources: [NDIS Commission complaint policy](https://www.ndiscommission.gov.au/about-us/legislation-rules-and-policies/complaints-policy), [AHRC disability discrimination guidance](https://humanrights.gov.au/complaints/complaint-areas/disability-discrimination?navPos=0). Agency powers, legal deadlines and individual jurisdiction require review before release. Participant co-review, accessibility, authorship and rights approval remain open.
 
 [Plain-language companion](institutional-accountability-plain-language.md)
+
+## Fact-check clarification — 14 December 2026
+
+Queensland Human Rights Act complaints require a prior complaint to the relevant public entity and normally 45 business days waiting. Exceptional circumstances may waive waiting, not the prior complaint. Most discrimination complaints differ. Registered NDIS providers delivering supports in Queensland may be functional public entities; the Commonwealth NDIA is not a Queensland public entity. https://www.qhrc.qld.gov.au/your-rights/human-rights/about-the-human-rights-act ; https://www.qhrc.qld.gov.au/complaints/before-making-a-complaint ; https://www.qhrc.qld.gov.au/__data/assets/pdf_file/0007/19816/QHRC_factsheet_Complaints_ComplaintsProcess.pdf .
