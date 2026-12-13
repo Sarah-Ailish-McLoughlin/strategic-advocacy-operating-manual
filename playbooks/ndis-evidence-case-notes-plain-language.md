@@ -52,3 +52,5 @@ I need help. My needs have changed. Please listen. Please explain. Please write 
 Suggested vocabulary for existing approved AAC assets: help, change, record, today, yesterday, pain, tired, safe, support, privacy, yes, no. Use the person's preferred communication system; do not assume symbols are universally understood.
 
 See the [full toolkit](ndis-evidence-case-notes.md) for official sources. Reuse existing Module 5 and 6 resources where suitable and authorised. Participant co-review, Easy Read layout, approved symbol validation and accessibility checks remain required.
+
+My own notes can help explain my needs. The NDIS may also need information from a health professional. I can ask which evidence is required. A provider cannot ask for a reassessment for me just because I give permission.
