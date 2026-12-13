@@ -19,7 +19,7 @@ If there is immediate danger or a medical emergency, call 000. Do not wait for a
 
 A variation may address urgent, temporary or smaller changes. A reassessment may be appropriate for substantial ongoing changes. Exhausting a budget alone does not establish an emergency. Explain the changed circumstances and the actual risks to your disability support needs. Ask about crisis or emergency funding where relevant; approval is not automatic.
 
-If a budget reduction affects your 24-hour disability support needs, ask the NDIA promptly whether the high support needs variation pathway applies. The NDIA fact sheet describes a 90-day request window from the support determination; confirm your individual dates immediately. Do not wait for a routine renewal.
+If a support determination has reduced your budget and you receive funded 24-hour disability supports, ask the NDIA promptly whether the high support needs variation pathway applies. The NDIA fact sheet describes a 90-day request window from the support determination; confirm your individual dates immediately. Do not wait for a routine renewal.
 
 Use the official request form and evidence requirements. For reassessment, the participant, plan nominee or child representative submits the request. For variation, another person may assist with appropriate consent. Ask for accessible communication and written reasons. If a decision is adverse, seek independent advocacy or legal advice promptly about review rights and deadlines; a complaint is not a substitute for a review request.
 
@@ -43,6 +43,9 @@ Reuse existing NDIS Navigator Modules 1–3 plan, budget and provider worksheets
 - [NDIS request process](https://www.ndis.gov.au/participants/changing-your-plan/ways-change-your-plan/how-ask-change-your-plan)
 - [NDIS reassessment changes](https://www.ndis.gov.au/news/11656-changes-plan-reassessments)
 
-Review before release and whenever rules change. Specific October reduction exemptions and February renewal commencement require separate source confirmation before inclusion. Human accessibility, participant review, authorship and licensing gates remain open.
+Review before release and whenever rules change. Individual application of exemptions and renewal arrangements requires confirmation. Human accessibility, participant review, authorship and licensing gates remain open.
 
 [Plain-language companion](ndis-support-continuity-plain-language.md)
+
+## Reform dates and safeguards
+From 1 October 2026, the specified reductions apply to new or reassessed plans in social, economic and community participation and improved daily living skills; certain supports are excluded. From 1 February 2027, renewals replace continuations, generally for 12 months. One-off supports do not automatically carry forward. Check your notice and ask about a variation if an outstanding one-off purchase is affected. Routine renewal does not itself require new reports. Existing-framework plans are scheduled for renewal or reassessment by 30 September 2027. Sources: https://www.ndis.gov.au/news/11695-changes-support-budgets-1-october and https://ndis.gov.au/news/11762-plan-renewals-starting-1-february-2027 (18 November 2026); https://ndis.gov.au/media/6396/download?attachment= confirms the 90-day high-support-needs request window starts when the determination is applied.
