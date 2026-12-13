@@ -6,7 +6,7 @@ Draft for review — 14 December 2026. Australia. General information, not indiv
 
 Since 1 December 2026, the claiming limit is 90 days from delivery of the support, including for self-managed participants. Check unpaid invoices and unsubmitted claims today. Ask your provider or plan manager to confirm the actual lodgement date, not just the invoice date. Never alter service dates to make a claim eligible.
 
-For a late claim, contact the NDIA promptly about exceptional circumstances and the appropriate enquiry route. Explain the delay and retain supporting records. Payment is not assured. A rejected claim does not by itself establish that you personally owe the provider; obtain advice on your agreement and circumstances.
+For a late claim, contact the NDIA promptly about exceptional circumstances and submit an individual Claim and Payment Enquiry where applicable (NDIA guidance, 18 November 2026). Explain the delay and retain supporting records. Payment is not assured. A rejected claim does not by itself establish that you personally owe the provider; obtain advice on your agreement and circumstances.
 
 ## Compare your funding and commitments
 
