@@ -46,3 +46,5 @@ See the [full toolkit](institutional-accountability.md) for official sources. Re
 ## Fact-check clarification — 14 December 2026
 
 For a Queensland human rights complaint I first complain to the responsible public organisation. I normally wait 45 business days. If urgent I can ask the Queensland Human Rights Commission about help sooner. Discrimination complaints can have different rules.
+
+The Queensland Human Rights Commission says I should complain within 12 months of what happened. It may accept an older complaint. I can ask for help quickly to check my time limit.
