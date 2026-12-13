@@ -43,3 +43,6 @@ Suggested vocabulary for existing approved AAC assets: help, stop, safe, support
 ## Review
 
 Based on the [support continuity toolkit](ndis-support-continuity.md). Reuse existing Module 6 communication materials and approved icons where rights and suitability are confirmed. Participant co-review, Easy Read layout, symbol validation and accessibility checks are required before release.
+
+## Changes to plans
+From 1 February 2027, the NDIS starts renewing plans instead of rolling them over. Some funding may change. Money for one-off supports may not carry over. I can ask about my own plan and get help before it changes. If I receive funded support around the clock and a reduction affects my needs, I can ask quickly about a special plan change. There is a 90-day time limit from when the reduction is applied.
