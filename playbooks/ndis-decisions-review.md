@@ -8,7 +8,7 @@ Save the notice and reasons. Record when you received it, what changed, the deci
 
 ## Choose the pathway
 
-- Reviewable individual decision: request internal review within three months of receiving notice. Examples include plan approval, eligibility and refusal to vary or reassess a plan.
+- Reviewable individual decision: request internal review within three calendar months, counted from the day after receiving the written decision. Examples include plan approval, eligibility and refusal to vary or reassess a plan.
 - Statutory budget reduction: NDIA guidance says the reduction itself is not reviewable. Ask whether a separate individual decision is reviewable or a variation pathway applies; seek legal advice if uncertain.
 - Changed support needs: request a variation or reassessment as appropriate. This is not the same as challenging an earlier decision.
 - Service complaint: use the relevant complaints pathway, but separately protect review deadlines.
@@ -44,8 +44,11 @@ In your existing evidence record, capture notice receipt date, applicable review
 - [ART NDIS reviews](https://www.art.gov.au/applying-review/national-disability-insurance-scheme)
 - [NDIA participant service guarantee](https://www.ndis.gov.au/about-us/service-charter/participant-service-guarantee?seq_no=2)
 
-The service guarantee currently distinguishes a 90-day decision timeframe for whether to reassess a plan from a 28-day timeframe for conducting an agreed reassessment. These are agency process timeframes, not participant appeal deadlines.
+Agency processing timeframes are distinct from participant appeal deadlines.
 
 [Plain-language companion](ndis-decisions-review-plain-language.md)
 
 Reuse existing [evidence record](../templates/evidence-record.yaml) privately. Historical accessibility witnesses do not certify this supplement. Participant, legal currency, accessibility, authorship and rights review remain required before release.
+
+## Review clarification
+The support determination itself cannot be internally reviewed; other reviewable individual decisions remain distinct. A high-support-needs variation may be available for eligible participants receiving funded 24-hour supports, requested within 90 days of application of the determination. The ART expressly allows potential jurisdiction after an overdue internal review; confirm with the Tribunal. The 90-day reassessment decision period runs from receipt of required information, not necessarily initial contact. Sources: https://ndis.gov.au/media/7822/download?attachment= ; https://www.art.gov.au/applying-review/national-disability-insurance-scheme ; https://www.ndis.gov.au/news/11656-changes-plan-reassessments (effective 27 August 2026). The separate 28-day reassessment completion target and representation funding details require further confirmation.
