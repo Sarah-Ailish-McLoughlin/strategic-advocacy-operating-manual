@@ -53,3 +53,7 @@ Yes. No. Stop. Wait. Help. My choice. Explain. Private. Break. I disagree. I wan
 I can speak, point, type or use my communication device.
 
 Use the person's preferred communication system and existing approved AAC assets. Never infer consent from silence or pressure. See the [full toolkit](accessible-self-advocacy.md) for official sources. Reuse Module 4 and 6 materials where suitable and authorised. Participant co-review, Easy Read layout, symbol validation and accessibility checks remain required.
+
+## Fact-check clarification — 14 December 2026
+
+I can ask for help giving written permission or filling in the consent form. I can ask how to stop permission.
