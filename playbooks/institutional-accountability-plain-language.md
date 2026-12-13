@@ -42,3 +42,7 @@ A complaint is different from asking for a review of an NDIS decision. I can ask
 Suggested vocabulary for existing approved AAC assets: help, safe, unsafe, complaint, answer, wait, stop, unfair, private, explain, review, yes, no. I can speak, point, type or use my communication device.
 
 See the [full toolkit](institutional-accountability.md) for official sources. Reuse existing Navigator communication and case notes materials where suitable and authorised. Participant co-review, Easy Read layout, symbol validation and accessibility checks remain required.
+
+## Fact-check clarification — 14 December 2026
+
+For a Queensland human rights complaint I first complain to the responsible public organisation. I normally wait 45 business days. If urgent I can ask the Queensland Human Rights Commission about help sooner. Discrimination complaints can have different rules.
