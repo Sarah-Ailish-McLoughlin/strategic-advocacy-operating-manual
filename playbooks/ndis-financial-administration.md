@@ -42,15 +42,9 @@ Reuse Module 2 budget worksheets, Module 3 provider comparisons, Module 5 eviden
 - [Self-management and record keeping](https://www.ndis.gov.au/participants/using-your-funding/self-managed-funding/how-self-manage-your-funding)
 - [Plan manager responsibilities](https://ndis.gov.au/providers/working-participants/plan-managers/how-support-participants-plan-manager)
 
-Debt-specific statutory review rights and hardship procedures require separate verification before release; this draft provides general triage only.
+Under NDIS Act s45B, prescribed claim records generally must be retained from the claim date for three years (participant), seven years (provider), or five years (other claimant), subject to shorter periods prescribed by rules. Schedule 2 item 88 of the 2026 amendment applies this to claims made on or after commencement of that item; retain older records pending advice on applicable transitional and other obligations. Under ss182–184, debts may arise from payments without entitlement and repayment arrangements may be negotiated. Ask NDIA for a debt review if mistaken, or waiver/write-off under applicable statutory conditions. Write-off may be reversed if circumstances change. Seek advice before acknowledging disputed liability or making part payments, which can affect recovery limitation periods. Do not assume review suspends recovery. Sources: https://www.legislation.gov.au/C2013A00020/latest (ss45B,182–184 and Chapter 7 Division 4); https://www.legislation.gov.au/C2026A00066/asmade (Schedule 2 item 88); https://ndis.gov.au/governance/debt-management-and-recovery . Exact commencement and individual debt review jurisdiction require confirmation.
 
 [Plain-language companion](ndis-financial-administration-plain-language.md)
 
 Participant, legal currency, accessibility and rights review required before release.
 
-## Record retention and late claims clarification
-The reform overview specifies three years for participants, five for nominees and seven for providers; check commencement and transitional requirements for each role before disposal. Sources: https://www.ndis.gov.au/ndis-laws/securing-ndis-future-generations ; https://www.ndis.gov.au/news/11722-self-management-advisory-group-meeting-summary-september-2026 (17 September 2026). For exceptional late claims, ask about the individual Claim and Payment Enquiry process: https://www.ndis.gov.au/news/11764-new-90-day-claiming-timeframe-starts-1-december-2026 (effective 1 December 2026). Debt-specific legal rights remain unverified.
-
-## Fact-check clarification — 14 December 2026
-
-The reform overview specifies participant 3 years, nominee 5 years, provider 7 years. Confirm role-specific commencement and transitional rules before destroying records. https://www.ndis.gov.au/news/11722-self-management-advisory-group-meeting-summary-september-2026 ; https://www.ndis.gov.au/ndis-laws/securing-ndis-future-generations . Late claims: individual Claim and Payment Enquiry, effective 1 December 2026: https://www.ndis.gov.au/news/11764-new-90-day-claiming-timeframe-starts-1-december-2026 .
