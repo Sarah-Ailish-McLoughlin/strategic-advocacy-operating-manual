@@ -52,3 +52,5 @@ A review does not automatically stop a decision. If my support is at risk, I can
 Suggested vocabulary for existing approved AAC assets: decision, agree, disagree, review, help, time, letter, support, change, explain, yes, no. Use the person's preferred communication system.
 
 See the [full decisions and review toolkit](ndis-decisions-review.md) for official sources. Reuse existing Module 6 communication resources where suitable and authorised. Participant co-review, Easy Read layout and symbol validation remain required.
+
+The 3 months for internal review start the day after I get the written decision. If a funding reduction affects my funded support around the clock, I can ask about a special plan change. I can ask an advocate to help me check the deadline.
