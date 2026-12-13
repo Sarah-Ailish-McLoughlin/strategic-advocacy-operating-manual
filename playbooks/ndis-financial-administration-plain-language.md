@@ -52,4 +52,6 @@ Use existing approved AAC assets and the person's preferred communication system
 
 ## Fact-check clarification — 14 December 2026
 
-If I manage my own NDIS money, I must keep records for 3 years. Other rules may mean longer. I can ask before throwing records away.
+If I manage my own NDIS money, I generally must keep required records for 3 years from the day I make the claim. Older claims may have different rules. Other rules may mean longer. I can ask before throwing records away.
+
+If the NDIS says I owe money, I can ask it to check the debt. I can ask about paying in smaller amounts or whether it can waive or write off the debt. These requests may not be approved. I can get independent advice before agreeing that I owe money.
