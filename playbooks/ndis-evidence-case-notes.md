@@ -6,7 +6,7 @@ Draft for review — 14 December 2026. Australia. General information, not indiv
 
 For eligibility, the NDIA generally seeks functional evidence from the past 12 months; evidence confirming permanent impairment may be older. For a requested plan reassessment, the NDIA normally expects evidence dated within four months before the request and after approval of the current plan. These are different evidence pathways, not universal expiry dates. Ask your my NDIS contact about exceptions and support-specific requirements.
 
-A reassessment request needs the current official form and evidence demonstrating a substantial ongoing change in support needs. The participant, nominee or child representative can submit it. Do not assume a provider can submit on your behalf simply because you consent. For urgent or temporary changes, ask about variation instead. Do not miss a review deadline while collecting evidence.
+A reassessment request needs the current official form and evidence demonstrating a substantial ongoing change in support needs. The participant, nominee or child representative can submit it. Consent alone does not allow a provider to request a reassessment on your behalf. For urgent or temporary changes, ask about variation instead. Do not miss a review deadline while collecting evidence.
 
 ## Add these fields to your existing Module 5 case notes
 
@@ -54,3 +54,6 @@ Reuse Navigator Module 5 case notes and records, Module 4 meeting preparation, M
 [Plain-language companion](ndis-evidence-case-notes-plain-language.md)
 
 Participant, legal currency, accessibility and rights review required before release.
+
+## Evidence clarification
+Eligibility evidence should come from an appropriate treating professional; personal accounts supplement rather than replace required professional evidence. Reassessment evidence may include relevant reports or observations from treating professionals, therapists or support workers, depending on the request. The usual four-month currency rule is not a universal expiry date. Sources: https://www.ndis.gov.au/applying/gathering-evidence/how-gather-evidence ; https://www.ndis.gov.au/participants/changing-your-plan/types-plan-changes/what-plan-reassessment (current 4 December 2026); reassessment request changes effective 27 August 2026: https://www.ndis.gov.au/news/11656-changes-plan-reassessments .
