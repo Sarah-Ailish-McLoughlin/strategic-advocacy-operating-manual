@@ -54,3 +54,5 @@ Suggested vocabulary for existing approved AAC assets: decision, agree, disagree
 See the [full decisions and review toolkit](ndis-decisions-review.md) for official sources. Reuse existing Module 6 communication resources where suitable and authorised. Participant co-review, Easy Read layout and symbol validation remain required.
 
 The 3 months for internal review start the day after I get the written decision. If a funding reduction affects my funded support around the clock, I can ask about a special plan change. I can ask an advocate to help me check the deadline.
+
+I can ask for help at the Tribunal. My NDIS money cannot pay someone to represent me there. It may pay for disability-related help I need to take part. I can ask about free advocacy or legal help.
