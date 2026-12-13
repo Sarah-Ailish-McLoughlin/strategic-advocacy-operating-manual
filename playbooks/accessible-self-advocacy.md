@@ -16,7 +16,7 @@ Ask people to address you directly. Use your preferred communication method. Ask
 
 ## Control consent
 
-The NDIA distinguishes permission to share information from permission for another person to act. Specify the person, information or action, purpose and duration. Consent may be limited to one occasion, a fixed period or ongoing until withdrawn. Use the official consent process; ask the NDIA how to record consent using your communication method. Confirm any withdrawal and ask what access remains. Consent does not override statutory restrictions on who may lodge particular requests. Do not share passwords or unnecessary personal records.
+The NDIA distinguishes permission to share information from permission for another person to act. Specify the person, information or action, purpose and duration. Consent may be limited to one occasion, a fixed period or ongoing until withdrawn. Use written consent or the official consent form; ask for accessible assistance. Confirm any withdrawal and ask what access remains. Consent does not override statutory restrictions on who may lodge particular requests. Do not share passwords or unnecessary personal records.
 
 ## Get independent assistance
 
@@ -46,3 +46,7 @@ Reuse existing Navigator Modules 4, 5 and 6, approved communication vocabulary a
 [Plain-language companion](accessible-self-advocacy-plain-language.md)
 
 Participant co-review, legal currency, accessibility, authorship and rights review required before release.
+
+## Fact-check clarification — 14 December 2026
+
+NDIA consent guidance current 23 November 2026: https://www.ndis.gov.au/about-us/sharing-information/how-give-consent . Informal verbal agreement alone is not listed as a route. Consent cannot authorise a provider to request reassessment: https://www.ndis.gov.au/participants/changing-your-plan/types-plan-changes/what-plan-reassessment (4 December 2026). Interpreting and representation details remain subject to confirmation.
