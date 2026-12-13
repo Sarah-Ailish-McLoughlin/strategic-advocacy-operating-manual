@@ -57,3 +57,5 @@ Use the person's preferred communication system and existing approved AAC assets
 ## Fact-check clarification — 14 December 2026
 
 I can ask for help giving written permission or filling in the consent form. I can ask how to stop permission.
+
+I can ask for a spoken-language interpreter without paying from my NDIS plan. Auslan is different. I can ask who will arrange and pay for my Auslan interpreter before my meeting.
