@@ -49,3 +49,7 @@ Money. Bill. Paid. Not paid. Help. Wrong. Explain. Time. Support. Safe.
 I can speak, point, type or use my communication device.
 
 Use existing approved AAC assets and the person's preferred communication system. See the [full toolkit](ndis-financial-administration.md) for official sources. Reuse Module 2 and 6 resources where suitable and authorised. Participant co-review, Easy Read layout and symbol validation remain required.
+
+## Fact-check clarification — 14 December 2026
+
+If I manage my own NDIS money, I must keep records for 3 years. Other rules may mean longer. I can ask before throwing records away.
